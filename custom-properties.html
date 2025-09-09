@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom properties</title>
+
+    <style>
+        :root {
+            --main-spacer: 1rem;
+            --main-color: purple;
+        }
+
+        .hero {
+            background-color: var(--main-color);
+            padding: var(--main-spacer);
+            font-size: var(--main-spacer);
+            margin-top: calc(var(--main-spacer) * 3);
+        }
+
+        section {
+            --main-spacer: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Custom properties</h1>
+    <div class="hero">
+        <h2>Title of hero section</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. A optio soluta ipsa, maiores eligendi accusantium
+            non velit ad, fuga sint similique sed neque placeat deserunt corporis, commodi deleniti iusto ea!</p>
+
+        <section class="hero" style="--main-color: crimson">
+            <h4>title of section</h4>
+            <ul>
+                <li>elemento1</li>
+                <li>elemento2</li>
+                <li>elemento3</li>
+            </ul>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Harum quis cumque, ex incidunt iure distinctio
+                sequi optio ipsum provident esse illo officia numquam ipsa perspiciatis tempora impedit, quisquam magni
+                ipsam! Unde officiis hic corrupti voluptatum vel nostrum distinctio accusantium rem quam pariatur ipsam
+                reiciendis totam, quo odit amet impedit tenetur?</p>
+        </section>
+    </div>
+</body>
+
+</html>

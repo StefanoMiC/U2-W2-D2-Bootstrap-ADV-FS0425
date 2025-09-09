@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Advanced</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        /* @media screen and (min-width: 992px) {
+            .card {
+                --bs-card-spacer-y: 0.5rem;
+                --bs-card-spacer-x: 0.5rem;
+            }
+        } */
+        /* @media screen and (min-width: 1200px) {
+            .card {
+                --bs-card-spacer-y: 0.75rem;
+                --bs-card-spacer-x: 0.75rem;
+            }
+        } */
+
+        .carousel-indicators [data-bs-target] {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-md bg-dark" data-bs-theme="dark">
+        <div class="container-xl">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Link</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <!-- Button trigger modal -->
+                    <button class="btn btn-info" type="button" data-bs-toggle="modal"
+                        data-bs-target="#exampleModal">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div id="carouselExample" class="carousel slide carousel-fade" data-bs-ride="true" data-bs-wrap="false">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="500">
+                <img src="https://images.unsplash.com/photo-1757044123133-6613b20ff24c?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    class="d-block w-100 object-fit-cover" alt="..." style="height: 30vh">
+            </div>
+            <div class="carousel-item" data-bs-interval="1500">
+                <img src="https://images.unsplash.com/photo-1757269267274-085b02b0ce8a?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    class="d-block w-100 object-fit-cover" alt="..." style="height: 30vh">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Second slide label</h5>
+                    <p>Some representative placeholder content for the second slide.</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="1000">
+                <img src="https://images.unsplash.com/photo-1756758005190-92941d91b8b2?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    class="d-block w-100 object-fit-cover" alt="..." style="height: 30vh">
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="https://images.unsplash.com/photo-1757023896801-c3b3d42e3f09?q=80&w=1561&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    class="d-block w-100 object-fit-cover" alt="..." style="height: 30vh">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <div class="container-xl">
+
+
+        <h1 class="bg-danger mb-0">Hello, world!</h1>
+
+
+        <div class="row justify-content-center justify-content-xl-end gy-3 gy-md-0 my-4">
+            <div class="col-10 col-sm-7 col-md-4 col-xl-3 order-xl-last">
+                <img class="img-fluid"
+                    src="https://images.unsplash.com/photo-1755398104393-746e52af4a9f?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="sunset" data-bs-toggle="collapse" data-bs-target="#section-to-collapse-1" aria-expanded="true"
+                    aria-controls="section-to-collapse-1">
+            </div>
+            <div class="col-12 col-md-8 col-xl-5 text-center text-md-start text-xl-end">
+                <div class="collapse show" id="section-to-collapse-1">
+                    <h4>Title</h4>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perspiciatis hic laudantium qui animi
+                        sit.
+                        Sint libero quas dolor ullam quod voluptate facilis commodi quia amet voluptatibus, fuga quae
+                        numquam architecto.</p>
+                </div>
+                <div>
+                    <button class="btn btn-success d-none d-lg-inline-block" data-bs-toggle="collapse"
+                        data-bs-target="#section-to-collapse-1" aria-expanded="true"
+                        aria-controls="section-to-collapse-1"><span data-bs-toggle="tooltip"
+                            data-bs-title="Click to collapse section">Discover more</span></button>
+                </div>
+                <button class="btn btn-warning d-lg-none ">Sign up</button>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-auto">
+                <img class="img-fluid"
+                    src="https://images.unsplash.com/photo-1756916475341-ef71802fe5d3?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="sunset" width="356">
+            </div>
+            <div class="col-12 col-lg">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perspiciatis hic laudantium qui animi sit.
+                    Sint libero quas dolor ullam quod voluptate facilis commodi quia amet voluptatibus, fuga quae
+                    numquam architecto.</p>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Blanditiis maiores unde dolorum libero
+                    mollitia totam nihil cupiditate excepturi ullam laboriosam!</p>
+            </div>
+            <div class="col-12 col-lg">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perspiciatis hic laudantium qui animi sit.
+                    Sint libero quas dolor ullam quod voluptate facilis commodi quia amet voluptatibus, fuga quae
+                    numquam architecto.</p>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Blanditiis maiores unde dolorum libero
+                    mollitia totam nihil cupiditate excepturi ullam laboriosam!</p>
+            </div>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-6 gy-md-3 gx-lg-1">
+                <div class="col">
+                    <div class="card">
+                        <img src="https://plus.unsplash.com/premium_photo-1757260019137-0d1e8389c9d3?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            class="card-img-top" alt="hills">
+                        <div class="card-body p-lg-0 p-xl-2">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of
+                                the card’s content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="https://plus.unsplash.com/premium_photo-1757260019137-0d1e8389c9d3?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            class="card-img-top" alt="hills">
+                        <div class="card-body p-lg-0 p-xl-2">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of
+                                the card’s content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="https://plus.unsplash.com/premium_photo-1757260019137-0d1e8389c9d3?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            class="card-img-top" alt="hills">
+                        <div class="card-body p-lg-0 p-xl-2">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of
+                                the card’s content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="https://plus.unsplash.com/premium_photo-1757260019137-0d1e8389c9d3?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            class="card-img-top" alt="hills">
+                        <div class="card-body p-lg-0 p-xl-2">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of
+                                the card’s content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="https://plus.unsplash.com/premium_photo-1757260019137-0d1e8389c9d3?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            class="card-img-top" alt="hills">
+                        <div class="card-body p-lg-0 p-xl-2">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of
+                                the card’s content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="https://plus.unsplash.com/premium_photo-1757260019137-0d1e8389c9d3?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            class="card-img-top" alt="hills">
+                        <div class="card-body p-lg-0 p-xl-2">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of
+                                the card’s content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Elimina elemento</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        Sei sicuro di volerlo cancellare?
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-danger" onclick="console.log('deleted')"
+                            data-bs-dismiss="modal">Delete</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+
+        <script>
+            const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+            const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+        </script>
+</body>
+
+</html>
